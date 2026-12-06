@@ -1,0 +1,14 @@
+# cas-kit
+
+> Content-addressed blob store: BLAKE3 addressing, 2-hex bucketing, optional Zstd, packfiles, verify-on-read. Extracted from Suture.. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [cas-kit](https://docs.rs/cas-kit): v1.0.0, Content-addressed blob store: BLAKE3 addressing, 2-hex bucketing, optional Zstd, packfiles, verify-on-read. Extracted from Suture.
+
+## Docs
+
+- [cas-kit site](https://cas-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/cas-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
