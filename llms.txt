@@ -4,7 +4,7 @@
 
 ## Crates
 
-- [cas-kit](https://docs.rs/cas-kit): v1.0.0, Content-addressed blob store: BLAKE3 addressing, 2-hex bucketing, optional Zstd, packfiles, verify-on-read. Extracted from Suture.
+- [cas-kit](https://docs.rs/cas-kit): v1.0.1, Content-addressed blob store: BLAKE3 addressing, 2-hex bucketing, optional Zstd, packfiles, verify-on-read. Extracted from Suture.
 
 ## Docs
 
