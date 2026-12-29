@@ -1,4 +1,86 @@
 
 # cargo-vet audits file
 
-[audits]
+[[audits.cas-kit]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.1"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.getrandom]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.3.4"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.pin-project-lite]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.2.19"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.r-efi]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "5.3.0"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.0.230"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde_core]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.0.230"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde_derive]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.0.230"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde_json]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.0.157"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.tokio]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.54.1"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.wasip2]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.4+wasi-0.2.12"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.wit-bindgen]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.57.1"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.zstd]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.13.4"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.zstd-safe]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "7.4.2"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.zstd-sys]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "2.2.0+zstd.1.6.0"
+notes = "fleet serde lock refresh (RS3)"
