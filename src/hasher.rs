@@ -34,7 +34,7 @@ pub fn hash_file(path: &std::path::Path) -> Result<Hash, std::io::Error> {
     let mut hasher = blake3::Hasher::new();
     let file = std::fs::File::open(path)?;
     let mut reader = std::io::BufReader::new(file);
-    const BUFFER_SIZE: usize = 64 * 1024; // 64 KB chunks
+    const BUFFER_SIZE: usize = 64 * units::bytes::KIB as usize; // 64 KB chunks
     let mut buffer = [0u8; BUFFER_SIZE];
 
     loop {

@@ -22,7 +22,7 @@ pub const DEFAULT_COMPRESSION_LEVEL: i32 = 3;
 /// Maximum decompressed size to prevent zip bombs.
 /// 1 GB is a reasonable safety limit for v0.1.
 #[cfg(feature = "zstd")]
-pub const MAX_DECOMPRESSED_SIZE: usize = 1024 * 1024 * 1024;
+pub const MAX_DECOMPRESSED_SIZE: usize = 1024 * units::bytes::MIB as usize;
 
 /// Compress data using Zstd at the given level.
 ///

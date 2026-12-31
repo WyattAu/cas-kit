@@ -12,6 +12,7 @@ categories = ["filesystem", "data-structures"]
 exclude = ["/target"]
 
 [dependencies]
+units-kit = "0.2" # estate unit constants
 blake3 = "1.8"
 clap = { version = "4", features = ["derive"] }
 thiserror = "2.0"

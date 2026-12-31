@@ -22,3 +22,20 @@ jobs:
       # FFI (which miri cannot execute at all) are excluded per-test via
       # `#[cfg_attr(miri, ignore)]` with the reason documented at each site.
       miri-flags: -Zmiri-disable-isolation
+
+  fuzz-smoke:
+    name: fuzz smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: dtolnay/rust-toolchain@433b34784f5b975f1a98afdfcd8723899f9db394 # nightly 2026-12-15
+        with:
+          # The SHA pin lost the dated-ref semantics: this action's default
+          # input is floating nightly. Pin to the dated nightly this job was
+          # written for; bump deliberately, not silently (exemplar dc0a399).
+          toolchain: nightly-2026-12-15
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - run: cargo install cargo-fuzz --locked
+      - name: pack index load smoke (60s)
+        run: cargo fuzz run fuzz_pack_index_load -- -max_total_time=60 -max_len=16384 -detect_leaks=0

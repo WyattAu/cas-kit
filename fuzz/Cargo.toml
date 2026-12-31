@@ -1,0 +1,20 @@
+[package]
+name = "cas-kit-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[workspace]
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+cas-kit = { path = ".." }
+
+[[bin]]
+name = "fuzz_pack_index_load"
+path = "fuzz_targets/fuzz_pack_index_load.rs"
+test = false
+doc = false
